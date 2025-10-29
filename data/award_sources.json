@@ -1,0 +1,39 @@
+[
+  {
+    "urls": [
+      "https://wusa.ca/about/awards/"
+    ],
+    "tags": [
+      "undergrad"
+    ],
+    "year": "Fall 2025",
+    "deadline": "2025-10-31"
+  },
+  {
+    "urls": [
+      "https://uwaterloo.ca/student-awards-financial-aid/awards/80s-athena-alumnae-volleyball-award",
+      "https://uwaterloo.ca/student-awards-financial-aid/awards/am-snider-family-award-excellence-design",
+      "https://uwaterloo.ca/student-awards-financial-aid/awards/aw-cole-prize"
+    ],
+    "tags": [
+      "engineering"
+    ],
+    "year": "Fall 2025",
+    "deadline": null
+  },
+  {
+    "urls": [
+      "https://uwaterloo.ca/student-awards-financial-aid/awards/abbott-medical-optics-award-research-contact-lens-care",
+      "https://uwaterloo.ca/student-awards-financial-aid/awards/abundance-award-women",
+      "https://uwaterloo.ca/student-awards-financial-aid/awards/accenture-award",
+      "https://uwaterloo.ca/student-awards-financial-aid/awards/adam-weiss-community-leadership-award",
+      "https://uwaterloo.ca/student-awards-financial-aid/awards/adel-sedra-entrepreneurship-award-capstone-design",
+      "https://uwaterloo.ca/student-awards-financial-aid/awards/aftab-patla-memorial-award-kinesiology"
+    ],
+    "tags": [
+      "undergraduate"
+    ],
+    "year": "Fall 2025",
+    "deadline": "2025-11-05"
+  }
+]
